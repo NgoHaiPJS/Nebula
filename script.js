@@ -1,0 +1,1 @@
+const neb = document.getElementById('nebula');neb.addEventListener('click',()=>alert('Nebula touched'))
